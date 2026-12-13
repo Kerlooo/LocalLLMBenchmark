@@ -18,7 +18,7 @@ Questo è il mio hardware locale. Per i video di norma utilizzo invece 2 GPU RTX
 > **Nota:** non sono affiliato in alcun modo con Vast.ai, nessun link è sponsorizzato.
 
 ## Perché uso Q4/5 come quantizzazione?
-Di norma i modelli quantizzati a 4/5 bit differiscono negativamente di poco come performance quindi preferisco avere maggiore velocità perdendo pochissime performance. Evito sempre di utilizzare modelli al di sotto di Q4.
+I modelli quantizzati a 4/5 bit perdono pochissima qualità rispetto all'originale, in cambio di molta più velocità e meno VRAM. Evito sempre quantizzazioni sotto i 4 bit (le IQ4, come IQ4_XXS, rientrano in questa fascia).
 
 ## Struttura della repo
 
