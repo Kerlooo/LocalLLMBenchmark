@@ -1,7 +1,7 @@
 # LocalLLMBenchmark
 
 ## Perché questa repo?
-Ho creato questa repo per condividere i test che faccio nel mio [canale](https://www.youtube.com/@kerlooo)
+Ho creato questa repo per condividere i test che faccio nel mio [canale YouTube](https://www.youtube.com/@kerlooo)
 
 ## Hardware e software
 
@@ -32,3 +32,7 @@ Di norma i modelli quantizzati a 4/5 bit differiscono negativamente di poco come
 3. Qwen 3.8 27B 
 4. Cyber Tiel Coder 35B A3B
 5. Qwen 3.6 35B A3B
+
+## Licenza
+
+Distribuito con licenza [MIT](LICENSE). Il codice nelle cartelle dei modelli è generato dai modelli testati.
