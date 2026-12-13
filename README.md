@@ -20,6 +20,18 @@ Questo è il mio hardware locale. Per i video di norma utilizzo invece 2 GPU RTX
 ## Perché uso Q4/5 come quantizzazione?
 Di norma i modelli quantizzati a 4/5 bit differiscono negativamente di poco come performance quindi preferisco avere maggiore velocità perdendo pochissime performance. Evito sempre di utilizzare modelli al di sotto di Q4.
 
+## Struttura della repo
+
+Ogni modello ha la sua cartella, con una sottocartella per ogni test. Dentro ci sono il prompt usato e il codice generato dal modello:
+
+```
+<Modello>/
+├── README.md
+└── <Test>/
+    ├── prompt.md
+    └── codice.c (o altri file generati)
+```
+
 ## Modelli testati
 
 - [Cyber Tiel Coder 35B A3B](Cyber%20Tiel%20Coder%2035B%20A3B/)
@@ -29,7 +41,7 @@ Di norma i modelli quantizzati a 4/5 bit differiscono negativamente di poco come
 ## Classifica migliori modelli utilizzati in locale su hardware consumer:
 1. Qwen 4 35B A3B
 2. Qwen 3.8 FN
-3. Qwen 3.8 27B 
+3. Qwen 3.8 27B
 4. Cyber Tiel Coder 35B A3B
 5. Qwen 3.6 35B A3B
 
