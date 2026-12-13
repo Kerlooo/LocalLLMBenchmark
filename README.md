@@ -13,6 +13,10 @@ Ho creato questa repo per condividere i test che faccio nel mio [canale](https:/
 | Sistema operativo | Arch Linux |
 | Engine | Unsloth |
 
+Questo è il mio hardware locale. Per i video di norma utilizzo invece 2 GPU RTX 3090 o RTX 4090 affittate su [Vast.ai](https://vast.ai).
+
+> **Nota:** non sono affiliato in alcun modo con Vast.ai, nessun link è sponsorizzato.
+
 ## Perché uso Q4/5 come quantizzazione?
 Di norma i modelli quantizzati a 4/5 bit differiscono negativamente di poco come performance quindi preferisco avere maggiore velocità perdendo pochissime performance. Evito sempre di utilizzare modelli al di sotto di Q4.
 
