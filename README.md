@@ -1,7 +1,7 @@
 # LocalLLMBenchmark
 
 ## Perché questa repo?
-Ho creato questa repo per condividere i test che faccio nel mio [canale YouTube](https://www.youtube.com/@kerlooo)
+Ho creato questa repo per condividere i test che faccio nel mio [canale YouTube](https://www.youtube.com/@kerlooo).
 
 ## Hardware e software
 
@@ -38,7 +38,7 @@ Ogni modello ha la sua cartella, con una sottocartella per ogni test. Dentro ci 
 - [Qwen 3.6 35B A3B UD_Q4_K_M](Qwen%203.6%2035B%20A3B%20UD_Q4_K_M/)
 - [Qwen 4 35B A3B UD_IQ4_XXS](Qwen%204%2035B%20A3B%20UD_IQ4_XXS/) (MTP attivo, 2 token)
 
-## Classifica migliori modelli utilizzati in locale su hardware consumer:
+## Classifica migliori modelli utilizzati in locale su hardware consumer
 1. Qwen 4 35B A3B
 2. Qwen 3.8 FN
 3. Qwen 3.8 27B
